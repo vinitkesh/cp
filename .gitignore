@@ -9,6 +9,9 @@ c_v*.out
 *.dSYM
 *.stackdump
 
+./contest/*
+./practice/*
+
 # Editor or OS files
 .vscode/
 *.swp
