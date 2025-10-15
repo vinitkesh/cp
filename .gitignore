@@ -2,6 +2,10 @@
 *.o
 *.out
 *.exe
+# Ignore build artifacts, binaries, output files
+*.o
+*.out
+*.exe
 main
 a_v*.out
 b_v*.out
@@ -9,8 +13,9 @@ c_v*.out
 *.dSYM
 *.stackdump
 
+# Generated/problem folders
 contest/
-practice/
+practise/
 
 # Editor or OS files
 .vscode/

@@ -24,6 +24,12 @@ const ll LINF = 1e18;
 const double PI = acos(-1.0);
 const double EPS = 1e-9;
 
+void solve() {
+    // Implement the solution for each test case here
+    printf("Hello, World!\n");
+}
+
+
 int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
@@ -39,6 +45,3 @@ int main() {
     return 0;
 }
 
-void solve() {
-    // Implement the solution for each test case here
-}
