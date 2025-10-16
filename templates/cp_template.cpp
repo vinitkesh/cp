@@ -26,7 +26,7 @@ const double EPS = 1e-9;
 
 void solve() {
     // Implement the solution for each test case here
-    printf("Hello, World!\n");
+    
 }
 
 
