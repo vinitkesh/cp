@@ -1,12 +1,18 @@
 #!/bin/bash
 
-# This script saves the practise/main.cpp problem being solved in the practise folder.
-# Behavior:
-# - Asks whether the problem is from Codeforces. If yes, prompts for problem ID
-#   and suggests a filename <ProblemID>.cpp.
-# - Otherwise prompts for a unique problem code.
-# - Copies practise/main.cpp to practise/<unique>.cpp. If that filename already exists, appends
-#   _v<version> (e.g. _v2, _v3) to avoid overwriting.
+# ===========================================
+# cprun save script
+# Usage:
+#   cprun save
+# or
+#   ./save.sh
+# ===========================================
+# Description:
+#   Saves the current practise/main.cpp to problems/ or codeforces/ with a unique name.
+#   If the problem is from Codeforces, it will be saved in codeforces/ directory.
+#   If a file with the same name exists, it appends a version number to avoid overwriting.
+#   A header with metadata is prepended to the saved file.
+# ===========================================
 
 set -euo pipefail
 
