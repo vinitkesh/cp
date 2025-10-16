@@ -16,6 +16,8 @@ typedef vector<vll> vvll;
 #define all(x) (x).begin(), (x).end()
 #define sz(x) ((int)(x).size())
 #define pb push_back
+#define for(i,s,n) for ( int i=s,i<n;i++)
+#define rfor(i,n,e) for ( int i=n,i>=e;i--)
 
 // Constants
 const int MOD = 1e9 + 7;
