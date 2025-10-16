@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/bin/bash
 
 # This script saves the practise/main.cpp problem being solved in the practise folder.
 # Behavior:
