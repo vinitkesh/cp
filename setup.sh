@@ -21,6 +21,22 @@ echo "🔧 Making scripts executable..."
 chmod +x ./scripts/*.sh
 chmod +x ./run.sh
 
+echo "Create folders for contests and practise..."
+mkdir contest
+touch contest/A.cpp
+touch contest/B.cpp
+touch contest/C.cpp
+touch contest/D.cpp
+touch contest/E.cpp
+touch contest/F.cpp
+touch contest/input.txt
+touch contest/output.txt
+
+mkdir practise
+touch practise/main.cpp
+touch practise/input.txt
+touch practise/output.txt
+
 # Create wrapper in /usr/local/bin
 echo "📥 Installing cprun CLI globally..."
 
