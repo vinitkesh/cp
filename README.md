@@ -1,16 +1,21 @@
-# Codeforces CP Setup
+# Competitive Programming (CP) Setup Template
 `linux` `bash` `cpp` `competitive programming`
 
 This is a simple repo of scripts and templates that I use for solving problems online and a place for me to store some of the problems I have solved.
 
-Installation and Setup : 
+![Terminal screenshot](image.png)
+
+## Installation and Setup : 
+
+1. Fork the repo and clone it to your local machine.
+2. Run the following setup script to set up the necessary environment and configurations. (Make sure you are in `cp` directory)
 
 ```bash
-chmod +x ./setup.sh 
+sudo chmod +x ./setup.sh
 sudo ./setup.sh
 ```
 
-Usage : 
+## Usage : 
 
 ```txt
 Usage: cprun <command> [args...]
@@ -21,6 +26,6 @@ Commands:
   clear     Remove build artifacts / temp files
   help      Show this help message
 
-Examples:
+Example:
   cprun save
 ```
