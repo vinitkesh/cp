@@ -1,4 +1,11 @@
-#include <bits/stdc++.h>
+#include <iostream>
+#include <vector>
+#include <string>
+#include <utility>
+#include <algorithm>
+#include <cmath>
+#include <limits>
+
 using namespace std;
 
 // Common typedefs
@@ -16,15 +23,6 @@ typedef vector<vll> vvll;
 #define all(x) (x).begin(), (x).end()
 #define sz(x) ((int)(x).size())
 #define pb push_back
-#define for(i,s,n) for ( int i=s,i<n;i++)
-#define rfor(i,n,e) for ( int i=n,i>=e;i--)
-
-// Constants
-const int MOD = 1e9 + 7;
-const int INF = 1e9;
-const ll LINF = 1e18;
-const double PI = acos(-1.0);
-const double EPS = 1e-9;
 
 void solve() {
     // Implement the solution for each test case here
